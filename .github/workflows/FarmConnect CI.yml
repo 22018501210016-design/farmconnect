@@ -19,8 +19,8 @@ jobs:
 
       - name: Check required files
         run: |
-          test README.md
-          test prices.csv
+          test --f README.md
+          test --f prices.csv
 
       - name: Build passed
         run: echo "FarmConnect build passed"
